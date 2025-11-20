@@ -1,0 +1,14 @@
+@URL = http://localhost:3000/api
+GET {{URL}}/authors
+###
+GET {{URL}}/authors/78
+###
+POST {{URL}}/authors
+Content-type: application/json
+
+{   
+    "id_autor":55,
+    "name": "Cristina",
+    "email": "cristina@email.com",
+    "image": "cristina.jpg"
+}
