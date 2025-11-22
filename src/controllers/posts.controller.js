@@ -1,4 +1,4 @@
-import { selectAllPosts, selectPostById, insertPost, updatePost} from '../models/posts.model.js';
+import { selectAllPosts, selectPostById, insertPost, updatePostModel, selectPostsByAuthorId, deletePostById} from '../models/posts.model.js';
 
 export const getAllPosts = async (req, res) => {
   const posts = await selectAllPosts();
@@ -6,10 +6,7 @@ export const getAllPosts = async (req, res) => {
 };
 
 export const getPostById = async (req, res) => {
- // const {postId} = req.params;
-  //const result = await selectPostById(postId);
- // if (!result) return res.status(404).json({message: 'Post not found'});
-  res.json(result.post);
+  res.json(req.post);
 };
 
 export const createPost = async (req, res) => {

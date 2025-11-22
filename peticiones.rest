@@ -1,14 +1,69 @@
-@URL = http://localhost:3000/api
-GET {{URL}}/authors
-###
-GET {{URL}}/authors/78
-###
-POST {{URL}}/authors
-Content-type: application/json
+@baseUrl = http://localhost:3000/api
 
-{   
-    "id_autor":55,
-    "name": "Cristina",
-    "email": "cristina@email.com",
-    "image": "cristina.jpg"
+### ===== AUTORES =====
+
+###
+GET {{baseUrl}}/authors
+
+###
+POST {{baseUrl}}/authors
+Content-Type: application/json
+
+{
+  "name": "Juan Pérez",
+  "email": "juan.ffpegggrez@example.com",
+  "image": "juan.jpg"
 }
+
+###
+GET {{baseUrl}}/authors/4
+
+###
+PUT {{baseUrl}}/authors/6
+Content-Type: application/json
+
+{
+  "name": "Juan Pérez Actualizado",
+  "email": "juan.nuevo@example.com",
+  "image": "juan_new.jpg"
+}
+
+###
+DELETE {{baseUrl}}/authors/9
+
+### ===== POSTS =====
+
+###
+GET {{baseUrl}}/posts
+
+###
+POST {{baseUrl}}/posts
+Content-Type: application/json
+
+{
+  "title": "Mi segundo post",
+  "description": "Esta es la descripción del primer post que estoy escribiendo en esta API de Blog",
+  "category": "general",
+  "creation_date": "2025-11-18",
+  "author_id_author": 11
+}
+
+###
+GET {{baseUrl}}/posts/1
+
+###
+GET {{baseUrl}}/posts/author/12
+
+###
+PUT {{baseUrl}}/posts/14
+Content-Type: application/json
+
+{
+  "author_id_author": 9,
+  "title": "Mi primeyyyr post actualizado",
+  "description": "Contenido actualizado: esta es una versión mejorada de mi primer post",
+  "category": "general"
+}
+
+###
+DELETE {{baseUrl}}/posts/10

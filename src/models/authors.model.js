@@ -2,7 +2,6 @@ import db from  '../../config/db.js';
 
 export const selectAllAuthors = async () =>{    
     const [result] = await db.query('select * from author');
-    console.log('MODEL', result);
     return result;   
 }
 

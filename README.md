@@ -1,1 +1,14 @@
-# actividad8
+- Authors
+	- GET /api/authors — Listar autores
+	- GET /api/authors/:authorId — Obtener autor por id
+	- POST /api/authors — Crear autor
+	- PUT /api/authors/:authorId — Actualizar autor
+	- DELETE /api/authors/:authorId — Eliminar autor
+
+- Posts
+	- GET /api/posts — Listar posts (incluyendo datos del autor)
+	- GET /api/posts/:postId — Obtener post por id (incluyendo datos del autor)
+	- GET /api/posts/author/:authorId — Obtener todos los posts escritos por un autor
+	- POST /api/posts — Crear post
+	- PUT /api/posts/:postId — Actualizar post 
+	- DELETE /api/posts/:postId — Eliminar post
