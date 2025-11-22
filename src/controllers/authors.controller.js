@@ -12,11 +12,11 @@ export const getAllAuthors = async (req, res) => {
 
 export const getAuthorById = async (req, res) =>{
   //const {authorId} = req.params;
-  const result =  await selectAuthorById (req.params.authorId)
+ // const result =  await selectAuthorById (req.params.authorId)
   ///req.query (anadidos params a la url con ?)
   //res.json({message: 'recupero el autor por id'})
-  if (!result) return res.status(404).json({message: 'Author not found'});
-  res.json(result);
+ // if (!result) return res.status(404).json({message: 'Author not found'});
+  res.json(req.author);
 
 };
 
